@@ -1,6 +1,6 @@
 cask "neely" do
-  version "1.4.0"
-  sha256 "c41d349c0a2280a752190b202221f2b1a4e27c0b6f1f20d57bdb9202df4b6f0d"
+  version "1.5.0"
+  sha256 "b9540586fd90927ebe119457b75915fbf62ed5512fd6a26ec90e808a5fb26340"
 
   url "https://github.com/LonghornTaco/neely/releases/download/v#{version}/neely-#{version}-arm64.dmg"
   name "neely"
